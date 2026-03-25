@@ -1,0 +1,14 @@
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/bin/Debug/net10.0/AOOP5
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/bin/Debug/net10.0/AOOP5.deps.json
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/bin/Debug/net10.0/AOOP5.runtimeconfig.json
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/bin/Debug/net10.0/AOOP5.dll
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/bin/Debug/net10.0/AOOP5.pdb
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.AssemblyInfoInputs.cache
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.AssemblyInfo.cs
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.csproj.CoreCompileInputs.cache
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.dll
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/refint/AOOP5.dll
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.pdb
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/AOOP5.genruntimeconfig.cache
+/Users/volodymyr/RiderProjects/AOOP5/AOOP5/obj/Debug/net10.0/ref/AOOP5.dll
